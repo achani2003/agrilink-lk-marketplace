@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/dashboard.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/products.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/add-product.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/includes/farmer-farmer-sidebar.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/ai-insights.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/profile.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/controller/FarmerServlet.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/includes/officer-officer-sidebar.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/WEB-INF/web.xml</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/orders.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/order-details.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/payments.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/income-report.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/dao/FarmerDAO.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/income-summary.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/buyer/profile.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/buyer/orders.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/buyer/product-details.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/buyer/marketplace.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/includes/admin-sidebar.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/includes/admin-header.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/dashboard.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/farmers.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/buyers.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/officers.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/products.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/edit-product.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/edit-category.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/edit-product.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/controller/BuyerServlet.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/controller/MarketplaceServlet.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/controller/ProductImageServlet.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/login.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/register.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/low-stock.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/deliveries.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/admin/ai-dashboard.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/reviews.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/farmer/notifications.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/web/buyer/cart.jsp</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/controller/LoginServlet.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/controller/ProductServlet.java</file>
+            <file>file:/D:/netbeans_project/AgrilinkLK/src/java/com/agrilink/util/DBConnection.java</file>
+        </group>
+    </open-files>
+</project-private>
